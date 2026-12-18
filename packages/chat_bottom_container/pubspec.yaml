@@ -13,14 +13,13 @@ dependencies:
     sdk: flutter
   plugin_platform_interface: ^2.0.2
   shared_preferences: ^2.2.1
-  cupertino_ui: any
-  material_ui: any
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
   pigeon: ^17.3.0
+  material_ui: any
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
